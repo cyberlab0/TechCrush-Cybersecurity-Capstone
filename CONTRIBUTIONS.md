@@ -6,7 +6,7 @@ Michael Olowoselu handled Project 1 (networking and securing data transmission) 
 
 ## Presentation outline
 
-The team's speaking guide was structured for 16 slides and approximately 8–10 minutes:
+The group presentation was structured for 16 slides and approximately 8–10 minutes:
 
 - Slides 1–6: introduction, network design, segmentation, virtual lab, reconnaissance and data protection.
 - Slides 7–11: incident response lifecycle, phishing, ransomware, DDoS, roles and metrics.
