@@ -45,7 +45,7 @@ These tests support the intended policy for tested paths; they do not establish 
 | Ubuntu Server | Target | 10.10.10.10/24 | eth1 |
 | Kali Linux | Security workstation | 10.10.10.20/24 | eth0 |
 
-Ubuntu 24.04.4 LTS is recorded in the VM section; an inconsistent installer listing is excluded. Bidirectional ping returned zero loss in the report. OpenSSH was enabled on Ubuntu and remote login from Kali demonstrated with hostname and identity checks.
+The Ubuntu target was documented as Ubuntu 24.04.4 LTS. Bidirectional ping returned zero loss. OpenSSH was enabled on Ubuntu and remote login from Kali demonstrated with hostname and identity checks.
 
 ## Nmap reconnaissance
 
@@ -68,7 +68,7 @@ Host discovery succeeded. TCP/22 was open (OpenSSH 9.6p1 Ubuntu); 65,534 ports w
 | SSH | `ip.addr == 10.10.10.10 && tcp.port == 22` | TCP handshake, SSH negotiation and encrypted session traffic |
 | Nmap | `ip.addr == 10.10.10.10 && tcp` | SYN, SYN-ACK and RST patterns can distinguish scan responses |
 
-ICMP screenshot is included in the original report. SSH and Nmap capture methodology is documented, but corrected original captures are unavailable for independent validation. The interpretations above describe expected protocol behaviour, not newly verified packet observations.
+ICMP analysis was documented during the lab. SSH and Nmap capture methodology is documented, but corrected original captures are unavailable for independent validation. The interpretations above describe expected protocol behaviour, not newly verified packet observations.
 
 ## Data protection
 
@@ -78,4 +78,3 @@ The exercise used AES-256-CBC encryption and SHA-256 digests. Encryption protect
 
 Restrict SSH to authorized users, prefer key-based authentication, patch services, review ACLs, monitor traffic and repeat tests after configuration changes.
 
-Source: Group 20 technical report, pp. 1–14; presentation script, slides 2–6.
