@@ -23,4 +23,4 @@
 
 ## Artifact availability
 
-Original screenshots, packet captures and raw logs are not currently published in this repository. Results are limited to the training exercises; no production security assurance is claimed. Remote SSH brute-force activity and exact Wazuh inventory details remain unconfirmed.
+18 original Project 1 screenshots are available in the [network security documentation](../01-network-security/README.md). Raw packet captures and SIEM logs are not currently published. Results are limited to the training exercises; no production security assurance is claimed. Remote SSH brute-force activity and exact Wazuh inventory details remain unconfirmed.
