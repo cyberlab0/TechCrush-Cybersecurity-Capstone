@@ -14,7 +14,7 @@ flowchart LR
  D --> A[Alert analysis and MITRE ATT&CK]
 ```
 
-Deployment involved importing the appliance, registering agents, starting agent services and confirming active status in the dashboard. Exact hostnames and versions are not asserted because exact inventory details remain unconfirmed. Credentials and environment-specific identifiers are omitted.
+Deployment involved importing the appliance, registering agents, starting agent services and confirming active status in the dashboard. The lab inventory records Windows and Kali endpoints; exact versions and hostnames remain unconfirmed. Credentials and environment-specific identifiers are omitted.
 
 ## Detection exercises
 
@@ -23,7 +23,7 @@ Deployment involved importing the appliance, registering agents, starting agent 
 | Local Linux authentication failures | 5503, 5557 | T1110.001 | Password guessing scenario; remote SSH/Hydra not established |
 | Linux sudo elevation | 5402 | T1548.003 | Administrative elevation; not necessarily malicious |
 | Sensitive account-file access exercise | Mapping reported | T1003.008 | Credential-access scenario; raw event not available |
-| Windows Security log clearing | 63103 / Event ID 1102 | T1070.001 | Audit-log clearing observed in report |
+| Windows Security log clearing | 63103 / Event ID 1102 | T1070.001 | Windows audit-log clearing detected |
 
 The dashboard displayed 304 failed-login events; the count is not independently attributable to a single simulation without raw logs and a verified time window. Rule levels are not equivalent to incident severity.
 
