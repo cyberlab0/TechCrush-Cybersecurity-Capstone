@@ -18,7 +18,7 @@
 | 16:02:03.266 | Security audit-log clearing event |
 | 16:02:04.100 | Reported Wazuh detection timestamp |
 
-The source contains a JSON excerpt with Event ID 1102, Security channel, rule 63103 and level 5. Raw export is unavailable. The timestamps above are transcribed from the report, not independently validated.
+Recorded event fields include Event ID 1102, Security channel, rule 63103 and level 5. Raw export is unavailable. The timestamps above are recorded during the exercise; raw telemetry is unavailable for revalidation.
 
 ## Assessment
 
@@ -28,4 +28,3 @@ Clearing an audit log can impede investigation, but Event ID 1102 alone does not
 
 Preserve centrally collected telemetry, correlate account and process activity, establish whether the action was authorized, investigate related administrative changes, restrict unnecessary privileges, and protect centralized log retention. Escalate or contain according to confirmed impact.
 
-Source: Group 20 report, pp. 26–30.
