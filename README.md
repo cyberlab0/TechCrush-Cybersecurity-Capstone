@@ -32,4 +32,4 @@ Network design, IPv4 subnetting, VLANs, 802.1Q trunks, ACLs, Linux administratio
 
 ## Scope
 
-All testing described here concerns training environments. Results are limited to the documented tests, not a production security certification. Original reports are retained privately; this public edition excludes credentials and student identifiers. Missing raw captures and inconsistent source claims are explicitly identified in the evidence register.
+All testing described here concerns training environments. Results are limited to the documented tests, not a production security certification. Credentials and personal identifiers are excluded. See the evidence register for validation scope and available artifacts.
