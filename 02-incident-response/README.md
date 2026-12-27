@@ -25,3 +25,25 @@ Proposed metrics: time to declare, time to contain, affected asset count and tim
 
 Preserve relevant evidence before destructive remediation where practical. Confirm suspicious activity before declaring an incident; outages and traffic spikes may have benign causes. Record decisions, owners and timestamps. Validate recovery before closing an incident.
 
+
+## Operational checklists
+
+### Phishing
+1. Preserve the original message and headers; identify recipients and delivery scope.
+2. Determine whether links were opened, attachments executed or credentials submitted.
+3. Block confirmed malicious indicators and revoke affected sessions where appropriate.
+4. Review mailbox forwarding rules and authentication activity; validate account recovery.
+
+### Ransomware
+1. Identify affected endpoints and isolate them from shared resources.
+2. Preserve relevant logs and protect backup infrastructure from further access.
+3. Determine the initial access path and scope before rebuilding affected systems.
+4. Test clean backups, restore in stages and monitor for recurrence.
+
+### DDoS
+1. Confirm service degradation and establish traffic baselines.
+2. Identify affected services and coordinate upstream mitigation with the provider.
+3. Monitor legitimate traffic and adjust filtering to minimize collateral disruption.
+4. Validate service recovery and document mitigation effectiveness.
+
+These checklists are proposed procedures; execution requires authorization and environment-specific decisions.
