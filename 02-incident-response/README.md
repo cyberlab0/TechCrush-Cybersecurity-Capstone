@@ -4,7 +4,7 @@ Collaborative Group 20 deliverable for a hypothetical organizational environment
 
 ## Response model
 
-Preparation → detection and analysis → containment → eradication → recovery → post-incident review. The report uses the traditional incident-response lifecycle; it is not presented as a certification of compliance with current NIST guidance.
+Preparation → detection and analysis → containment → eradication → recovery → post-incident review. The playbooks use the traditional incident-response lifecycle; it is not presented as a certification of compliance with current NIST guidance.
 
 | Phase | Phishing | Ransomware | DDoS |
 |---|---|---|---|
@@ -25,4 +25,3 @@ Proposed metrics: time to declare, time to contain, affected asset count and tim
 
 Preserve relevant evidence before destructive remediation where practical. Confirm suspicious activity before declaring an incident; outages and traffic spikes may have benign causes. Record decisions, owners and timestamps. Validate recovery before closing an incident.
 
-Source: Group 20 report, pp. 14–19; presentation script, slides 7–11.
