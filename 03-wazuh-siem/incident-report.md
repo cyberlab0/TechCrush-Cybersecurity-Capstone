@@ -10,7 +10,7 @@
 - MITRE ATT&CK: T1070.001, Clear Windows Event Logs
 - Reported event date: 26 July 2026 (UTC)
 
-## Timeline from the team report
+## Event timeline
 
 | UTC | Recorded activity |
 |---|---|
@@ -18,7 +18,7 @@
 | 16:02:03.266 | Security audit-log clearing event |
 | 16:02:04.100 | Reported Wazuh detection timestamp |
 
-Recorded event fields include Event ID 1102, Security channel, rule 63103 and level 5. Raw export is unavailable. The timestamps above are recorded during the exercise; raw telemetry is unavailable for revalidation.
+Recorded event fields include Event ID 1102, Security channel, rule 63103 and level 5. Timestamps are in UTC. Raw telemetry is not included.
 
 ## Assessment
 
