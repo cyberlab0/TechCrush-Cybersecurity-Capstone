@@ -4,7 +4,7 @@ Collaborative Group 20 deliverable.
 
 ## Architecture
 
-Wazuh manager stack (4.x) deployed from an OVA in Oracle VirtualBox; Windows 10 and Kali Linux agents connected to the manager. Dashboard evidence in the report shows two active endpoints.
+Wazuh manager stack (4.x) deployed from an OVA in Oracle VirtualBox; Windows 10 and Kali Linux agents connected to the manager. Dashboard evidence shows two active endpoints.
 
 ```mermaid
 flowchart LR
@@ -14,7 +14,7 @@ flowchart LR
  D --> A[Alert analysis and MITRE ATT&CK]
 ```
 
-Deployment involved importing the appliance, registering agents, starting agent services and confirming active status in the dashboard. Exact hostnames and versions are not asserted because the source records are inconsistent. Credentials and environment-specific identifiers are omitted.
+Deployment involved importing the appliance, registering agents, starting agent services and confirming active status in the dashboard. Exact hostnames and versions are not asserted because exact inventory details remain unconfirmed. Credentials and environment-specific identifiers are omitted.
 
 ## Detection exercises
 
@@ -25,7 +25,7 @@ Deployment involved importing the appliance, registering agents, starting agent 
 | Sensitive account-file access exercise | Mapping reported | T1003.008 | Credential-access scenario; raw event not available |
 | Windows Security log clearing | 63103 / Event ID 1102 | T1070.001 | Audit-log clearing observed in report |
 
-The report includes a dashboard count of 304 failed-login events; the count is not independently attributable to a single simulation without raw logs and a verified time window. Rule levels are not equivalent to incident severity.
+The dashboard displayed 304 failed-login events; the count is not independently attributable to a single simulation without raw logs and a verified time window. Rule levels are not equivalent to incident severity.
 
 ## SOC workflow
 
@@ -33,4 +33,3 @@ Review alert metadata, correlate endpoint identity and timestamps, inspect surro
 
 See [incident investigation](incident-report.md) for the Windows case.
 
-Source: Group 20 report, pp. 19–30; presentation script, slides 12–15.
